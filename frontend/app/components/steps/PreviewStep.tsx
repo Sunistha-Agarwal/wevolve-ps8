@@ -11,6 +11,22 @@ export default function PreviewStep({
   onCopy,
   onSave
 }: PreviewStepProps) {
+  const handleRegenerate = () => {
+    const collectedData = {
+      jobTitle: generatedDescription?.jobTitle,
+      companyName: generatedDescription?.companyName,
+      aboutRole: generatedDescription?.aboutRole,
+      responsibilities: generatedDescription?.responsibilities,
+      requiredSkills: generatedDescription?.requiredSkills,
+      preferredSkills: generatedDescription?.preferredSkills,
+      experience: generatedDescription?.experience,
+      benefits: generatedDescription?.benefits,
+      companyDescription: generatedDescription?.companyDescription,
+    };
+    console.log("Collected Data:", collectedData);
+    onRegenerate();
+  };
+
   if (!generatedDescription) {
     return (
       <Card>
@@ -44,7 +60,7 @@ export default function PreviewStep({
             <Button
               variant="outline"
               size="sm"
-              onClick={onRegenerate}
+              onClick={handleRegenerate}
               disabled={isGenerating}
             >
               <RefreshCw className={`w-4 h-4 mr-2 ${isGenerating ? 'animate-spin' : ''}`} />

@@ -33,8 +33,8 @@ export default function BasicInfoStep({ formData, onUpdate }: StepProps) {
           <Input
             id="jobTitle"
             placeholder="e.g., Senior Software Engineer"
-            value={formData.jobTitle}
-            onChange={(e) => onUpdate('jobTitle', e.target.value)}
+            value={formData.job_title}
+            onChange={(e) => onUpdate('job_title', e.target.value)}
           />
         </div>
 
@@ -45,8 +45,8 @@ export default function BasicInfoStep({ formData, onUpdate }: StepProps) {
           <Input
             id="companyName"
             placeholder="e.g., Tech Corp Inc."
-            value={formData.companyName}
-            onChange={(e) => onUpdate('companyName', e.target.value)}
+            value={formData.company}
+            onChange={(e) => onUpdate('company', e.target.value)}
           />
         </div>
 
@@ -55,8 +55,8 @@ export default function BasicInfoStep({ formData, onUpdate }: StepProps) {
             Industry <span className="text-destructive">*</span>
           </Label>
           <Select
-            value={formData.industry}
-            onValueChange={(value) => onUpdate('industry', value)}
+            value={formData.industry_domain}
+            onValueChange={(value) => onUpdate('industry_domain', value)}
           >
             <SelectTrigger id="industry">
               <SelectValue placeholder="Select an industry" />

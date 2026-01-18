@@ -1,11 +1,11 @@
 export interface FormData {
-  jobTitle: string;
-  companyName: string;
-  industry: string;
-  experienceLevel: string;
-  skills: string[];
-  companyCulture: string;
-  specialRequirements: string;
+  job_title: string;
+  company: string;
+  industry_domain: string;
+  experience_level: string;
+  key_skills: string[];
+  company_culture: string;
+  special_requirements: string;
 }
 
 export interface GeneratedDescription {

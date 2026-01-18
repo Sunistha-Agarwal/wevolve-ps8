@@ -9,7 +9,8 @@ const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8000';
  */
 export async function generateJobDescription(formData: FormData): Promise<GeneratedDescription> {
   try {
-    const response = await fetch(`${API_URL}/api/generate`, {
+    console.log(JSON.stringify(formData))
+    const response = await fetch(`${API_URL}/generate`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
